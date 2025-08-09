@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Selamat Pagi Istriku</title>
+
+  <!-- Google Fonts: Great Vibes + Playfair Display -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#d9303e;
+      --frame:#ffffff;
+      --page-padding:20px;
+    }
+    html,body{
+      height:100%;
+      margin:0;
+      background:var(--bg);
+      font-family: "Playfair Display", serif;
+      color:#fff;
+    }
+    .page {
+      box-sizing:border-box;
+      padding: var(--page-padding);
+      min-height:100vh;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      gap:16px;
+    }
+    .salutation {
+      font-family: "Great Vibes", cursive;
+      font-size: clamp(28px, 6vw, 64px);
+      text-shadow: 0 3px 10px rgba(0,0,0,0.25);
+      margin:0;
+      text-align:center;
+    }
+    .date {
+      font-size: clamp(14px, 2.6vw, 26px);
+      margin:0;
+      text-align:center;
+      font-weight:700;
+    }
+    .frame {
+      width: calc(100% - (var(--page-padding) * 2));
+      max-width: 1600px;
+      border: 8px solid var(--frame);
+      border-radius: 12px;
+      overflow:hidden;
+      background: #000;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    }
+    .frame video {
+      display:block;
+      width:100%;
+      height:auto;
+      object-fit: contain;
+      background:#000;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <h1 class="salutation">Selamat Pagi Istriku😘</h1>
+    <div class="date">Minggu, 10 Agustus 2025</div>
+
+    <div class="frame">
+      <video controls preload="metadata" playsinline>
+        <source src="https://www.dropbox.com/scl/fi/tqv9667okiuorr9deh3wt/lv_0_20250810052430.mp4?rlkey=a9sec20cax0em21nvf1w9iuce&st=rt9cizsp&raw=1" type="video/mp4">
+        Browser kamu tidak mendukung video HTML5.
+      </video>
+    </div>
+  </div>
+</body>
+</html>
